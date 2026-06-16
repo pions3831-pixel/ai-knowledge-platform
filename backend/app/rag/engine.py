@@ -31,7 +31,8 @@ class RAGEngine:
 
     def _get_llm(self):
         if settings.GOOGLE_API_KEY:
-            return ChatGoogleGenerativeAI(model="gemini-1.5-flash", google_api_key=settings.GOOGLE_API_KEY)
+            # Using a stable alias from the available list
+            return ChatGoogleGenerativeAI(model="gemini-flash-latest", google_api_key=settings.GOOGLE_API_KEY)
         else:
             raise ValueError("No API Key found for LLM (Google API Key is required)")
 

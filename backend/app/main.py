@@ -19,3 +19,7 @@ app.include_router(documents.router, prefix=settings.API_V1_STR + "/documents", 
 @app.get("/health")
 async def health_check():
     return {"status": "healthy"}
+
+@app.get("/")
+async def root():
+    return {"message": f"Welcome to {settings.PROJECT_NAME}", "docs": "/docs"}

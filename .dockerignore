@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+backend/venv/
+
+# Project Data
+chroma_db/
+sample.txt
+backend/.env
+
+# Git
+.git
+.gitignore
+.worktrees/
